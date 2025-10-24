@@ -1,0 +1,10 @@
+﻿numpy
+opencv-python
+tensorflow>=2.10
+keras
+scikit-learn
+pillow
+flask
+imutils
+playsound==1.2.2
+
